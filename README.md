@@ -74,10 +74,10 @@ Everything profiled for CyberJobs.cc is published on APIs.io rather than in this
 
 ### APIs (4)
 
-- [CyberJobs.cc Jobs API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-jobs-api/) — The Jobs API from CyberJobs.cc — 1 operation(s) for jobs.
-- [CyberJobs.cc Pay.csv API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-pay-csv-api/) — The Pay.csv API from CyberJobs.cc — 1 operation(s) for pay.csv.
 - [CyberJobs.cc Pay.json API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-pay-json-api/) — The Pay.json API from CyberJobs.cc — 1 operation(s) for pay.json.
-- [CyberJobs.cc Roles.json API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-roles-json-api/) — The Roles.json API from CyberJobs.cc — 1 operation(s) for roles.json.
+- [CyberJobs.cc Jobs API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-jobs-api/) — The Jobs API from CyberJobs.cc, for jobs.
+- [CyberJobs.cc Pay.csv API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-pay-csv-api/) — The Pay.csv API from CyberJobs.cc, for pay.csv.
+- [CyberJobs.cc Roles.json API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-roles-json-api/) — The Roles.json API from CyberJobs.cc, for roles.json.
 
 ### Published properties
 
@@ -127,27 +127,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.5** — thin · rubric 0.28.0 · scored 2026-11-14
+**Kin Score 38.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.8 |
-| Contract quality | 53.4 |
-| Contract governance | 79.1 |
+| Discoverability | 83.9 |
+| Contract quality | 63.5 |
+| Contract governance | 22.0 |
 | Operational transparency | 9.5 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 17.0 |
+| Access clarity | 34.8 |
 
-**Agent readiness 26.1** — agent-aware
+**Agent readiness 20.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
 | Auth Clarity | — |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
@@ -156,7 +156,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
@@ -164,6 +164,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
