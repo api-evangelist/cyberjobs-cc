@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CyberJobs.cc aggregates live cybersecurity job listings from over 700 employers, providing real-time role details, salary ranges, and remote work options. The platform reads applicant tracking systems such as Greenhouse, Lever, and Ashby to ensure up-to-date openings, and presents salary data, company insights, and tools for job seekers to filter by specialty, location, and compensation.
+CyberJobs.cc is a platform that continuously aggregates cybersecurity job postings from hundreds of employers, delivering up-to-date role details, salary information, and remote‑work options. It pulls data directly from applicant‑tracking systems like Greenhouse, Lever, and Ashby, ensuring listings stay current. Users can explore positions by specialty, location, and compensation, and gain insights into companies and market trends, supporting both job seekers and analysts interested in the security hiring landscape.
 
 **Areas:** Cybersecurity Jobs · Job Board · Salary Data · Remote Work · Security Hiring · Employer Listings
 
