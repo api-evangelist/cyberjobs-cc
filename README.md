@@ -122,6 +122,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://cyberjobs.cc)
 - [Documentation](https://cyberjobs.cc/data)
+- [API reference](https://cyberjobs.cc/openapi.json)
 - [Terms of service](https://cyberjobs.cc/legal/terms)
 - [Privacy policy](https://cyberjobs.cc/legal/privacy)
 
