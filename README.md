@@ -72,12 +72,13 @@ CyberJobs.cc is a platform that continuously aggregates cybersecurity job postin
 
 Everything profiled for CyberJobs.cc is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cyberjobs-cc/](https://apis.io/providers/cyberjobs-cc/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (5)
 
 - [CyberJobs.cc Pay.json API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-pay-json-api/) — The Pay.json API from CyberJobs.cc — 1 operation(s) for pay.json.
 - [CyberJobs.cc Jobs API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-jobs-api/) — The Jobs API from CyberJobs.cc, for jobs.
 - [CyberJobs.cc Pay.csv API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-pay-csv-api/) — The Pay.csv API from CyberJobs.cc, for pay.csv.
-- [CyberJobs.cc Roles.json API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-roles-json-api/) — The Roles.json API from CyberJobs.cc, for roles.json.
+- [CyberJobs.cc Roles.json API](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-roles-json-api/)
+- [CyberJobs.cc OpenAPI](https://apis.io/apis/cyberjobs-cc/cyberjobs-cc-openapi/) — The Roles.json API from CyberJobs.cc, for roles.json.
 
 ### Published properties
 
@@ -122,7 +123,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://cyberjobs.cc)
 - [Documentation](https://cyberjobs.cc/data)
-- [API reference](https://cyberjobs.cc/openapi.json)
+- [API reference](https://cyberjobs.cc/data)
 - [Terms of service](https://cyberjobs.cc/legal/terms)
 - [Privacy policy](https://cyberjobs.cc/legal/privacy)
 
